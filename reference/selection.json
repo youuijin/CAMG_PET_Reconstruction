@@ -1,0 +1,17 @@
+{
+  "mlem_iterations": {
+    "full": 20,
+    "20pct": 10,
+    "5pct": 5
+  },
+  "guidance": {
+    "full_constant": 0.03,
+    "full_early": 0.06,
+    "20pct_constant": 0.01,
+    "20pct_early": 0.03,
+    "5pct_constant": 0.01,
+    "5pct_early": 0.01
+  },
+  "criterion": "validation equal subject-weighted mean PSNR across three slices and three seeds, MLEM per unique measurement",
+  "failed_flow_cases": 0
+}

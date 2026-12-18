@@ -1,0 +1,14 @@
+{
+  "unconditional": {
+    "original_sha256": "caf95c2d815b08ad22b09da946df0382a05ac3dec4ca7e2ca1bb713693aa392a",
+    "step": 15000,
+    "base_channels": 32,
+    "weight_key": "ema"
+  },
+  "conditional": {
+    "original_sha256": "8f2047fdc3052c7aaee2ab31dc36a354393ccafe686c9662b67d0d0356a1c0fb",
+    "step": 4000,
+    "base_channels": 32,
+    "weight_key": "model"
+  }
+}
